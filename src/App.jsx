@@ -1,15 +1,16 @@
-import React from 'react';
+import React, { lazy, Suspense } from 'react';
 import { motion } from 'framer-motion';
 import HeroCanvas from './components/HeroCanvas';
 import Navbar from './components/Navbar';
 import DashboardMockup from './components/DashboardMockup';
-import ProductivitySection from './components/ProductivitySection';
-import CollaborationSection from './components/CollaborationSection';
-import GitHubSection from './components/GitHubSection';
-import MetaBrainSection from './components/MetaBrainSection';
-import KnowledgeSection from './components/KnowledgeSection';
-import JoinSection from './components/JoinSection';
-import Footer from './components/Footer';
+
+const ProductivitySection = lazy(() => import('./components/ProductivitySection'));
+const CollaborationSection = lazy(() => import('./components/CollaborationSection'));
+const GitHubSection = lazy(() => import('./components/GitHubSection'));
+const MetaBrainSection = lazy(() => import('./components/MetaBrainSection'));
+const KnowledgeSection = lazy(() => import('./components/KnowledgeSection'));
+const JoinSection = lazy(() => import('./components/JoinSection'));
+const Footer = lazy(() => import('./components/Footer'));
 
 const badges = [
   'Team Planner', 'Project Management', 'Virtual Office',
@@ -129,37 +130,51 @@ function App() {
       {/* ═══════════════════════════════════════════════════════════
           SECTION 2: Unmatched Productivity (Dark)
       ═══════════════════════════════════════════════════════════ */}
-      <ProductivitySection />
+      <Suspense fallback={null}>
+        <ProductivitySection />
+      </Suspense>
 
       {/* ═══════════════════════════════════════════════════════════
           SECTION 3: Work Together (White/Light Background)
       ═══════════════════════════════════════════════════════════ */}
-      <CollaborationSection />
+      <Suspense fallback={null}>
+        <CollaborationSection />
+      </Suspense>
 
       {/* ═══════════════════════════════════════════════════════════
           SECTION 4: Sync with GitHub (Dark)
       ═══════════════════════════════════════════════════════════ */}
-      <GitHubSection />
+      <Suspense fallback={null}>
+        <GitHubSection />
+      </Suspense>
 
       {/* ═══════════════════════════════════════════════════════════
           SECTION 5: Huly MetaBrain (Dark)
       ═══════════════════════════════════════════════════════════ */}
-      <MetaBrainSection />
+      <Suspense fallback={null}>
+        <MetaBrainSection />
+      </Suspense>
 
       {/* ═══════════════════════════════════════════════════════════
           SECTION 6: Knowledge at Your Fingertips (White/Light)
       ═══════════════════════════════════════════════════════════ */}
-      <KnowledgeSection />
+      <Suspense fallback={null}>
+        <KnowledgeSection />
+      </Suspense>
 
       {/* ═══════════════════════════════════════════════════════════
           SECTION 7: Join Section
       ═══════════════════════════════════════════════════════════ */}
-      <JoinSection />
+      <Suspense fallback={null}>
+        <JoinSection />
+      </Suspense>
 
       {/* ═══════════════════════════════════════════════════════════
           FOOTER
       ═══════════════════════════════════════════════════════════ */}
-      <Footer />
+      <Suspense fallback={null}>
+        <Footer />
+      </Suspense>
     </div>
   );
 }

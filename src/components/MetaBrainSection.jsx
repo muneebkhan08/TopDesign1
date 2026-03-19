@@ -159,21 +159,24 @@ export default function MetaBrainSection() {
           <div className="absolute inset-[-100px] md:inset-[-200px] z-[-1] pointer-events-none flex items-center justify-center overflow-hidden mix-blend-multiply opacity-[0.95]">
              {/* Main Central Linkage Light (Between Row 1 and Row 2) */}
              <motion.div
-               animate={{ opacity: [0.8, 1, 0.8] }}
+               whileInView={{ opacity: [0.8, 1, 0.8] }}
+               viewport={{ once: false, amount: 0 }}
                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
                className="absolute w-[800px] h-[300px] bg-gradient-to-r from-transparent via-[#1E90FF] to-transparent blur-[60px] top-[40%] left-1/2 -translate-x-1/2"
              />
 
              {/* Intense glowing core exactly between "Take notes" and "Sync in real time" */}
              <motion.div
-               animate={{ scale: [1, 1.1, 1] }}
+               whileInView={{ scale: [1, 1.1, 1] }}
+               viewport={{ once: false, amount: 0 }}
                transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
                className="absolute w-[300px] h-[300px] bg-[radial-gradient(circle_at_center,#00FFFF_0%,transparent_50%)] blur-[40px] top-[50%] left-[30%]"
              />
 
              {/* Secondary purple glow */}
              <motion.div
-               animate={{ scale: [1, 1.15, 1], opacity: [0.6, 0.8, 0.6], rotate: [0, 10, 0] }}
+               whileInView={{ scale: [1, 1.15, 1], opacity: [0.6, 0.8, 0.6], rotate: [0, 10, 0] }}
+               viewport={{ once: false, amount: 0 }}
                transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
                className="absolute w-[600px] h-[400px] bg-[radial-gradient(circle_at_center,#9D00FF_0%,transparent_60%)] blur-[80px] top-[20%] right-[10%]"
              />

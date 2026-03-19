@@ -31,11 +31,23 @@ function AnimatedClock() {
   };
 
   const [time, setTime] = useState(new Date());
+  const isVisibleRef = useRef(false);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => { isVisibleRef.current = entry.isIntersecting; },
+      { threshold: 0 }
+    );
+    if (clockRef.current) observer.observe(clockRef.current);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     let frameId;
     const render = () => {
-      setTime(new Date());
+      if (isVisibleRef.current) {
+        setTime(new Date());
+      }
       frameId = requestAnimationFrame(render);
     };
     frameId = requestAnimationFrame(render);

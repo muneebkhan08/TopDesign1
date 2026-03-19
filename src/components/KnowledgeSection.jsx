@@ -171,7 +171,7 @@ export default function KnowledgeSection() {
                    transition={{ repeat: Infinity, duration: 5, ease: "easeInOut" }}
                    className="absolute -top-[52px] -left-[24px] w-12 h-12 rounded-full border-2 border-white shadow-xl overflow-hidden bg-gray-200 z-10"
                  >
-                   <img src="https://i.pravatar.cc/150?img=11" alt="User" className="w-full h-full object-cover" />
+                   <img src="https://i.pravatar.cc/150?img=11" alt="User" loading="lazy" className="w-full h-full object-cover" />
                  </motion.div>
               </span>
             </h2>

@@ -47,12 +47,14 @@ export default function CollaborationSection() {
         {/* Dynamic Water Wave Ripples (Butterfly Effect) */}
         <div className="absolute left-[20%] top-[40%]">
           <motion.div 
-            animate={{ scale: [0.8, 2], opacity: [0.6, 0] }}
+            whileInView={{ scale: [0.8, 2], opacity: [0.6, 0] }}
+            viewport={{ once: false, amount: 0 }}
             transition={{ repeat: Infinity, duration: 4, ease: "easeOut" }}
             className="absolute rounded-full bg-blue-400 w-[300px] h-[300px] -ml-[150px] -mt-[150px] blur-[60px] mix-blend-multiply"
           />
           <motion.div 
-            animate={{ scale: [0.8, 2.5], opacity: [0.4, 0] }}
+            whileInView={{ scale: [0.8, 2.5], opacity: [0.4, 0] }}
+            viewport={{ once: false, amount: 0 }}
             transition={{ repeat: Infinity, duration: 4, delay: 1, ease: "easeOut" }}
             className="absolute rounded-full bg-cyan-300 w-[200px] h-[200px] -ml-[100px] -mt-[100px] blur-[40px] mix-blend-multiply"
           />
@@ -60,12 +62,14 @@ export default function CollaborationSection() {
 
         <div className="absolute right-[20%] top-[60%]">
           <motion.div 
-            animate={{ scale: [0.8, 2], opacity: [0.6, 0] }}
+            whileInView={{ scale: [0.8, 2], opacity: [0.6, 0] }}
+            viewport={{ once: false, amount: 0 }}
             transition={{ repeat: Infinity, duration: 4.5, delay: 2, ease: "easeOut" }}
             className="absolute rounded-full bg-blue-500 w-[250px] h-[250px] -ml-[125px] -mt-[125px] blur-[60px] mix-blend-multiply"
           />
           <motion.div 
-            animate={{ scale: [0.8, 2.2], opacity: [0.4, 0] }}
+            whileInView={{ scale: [0.8, 2.2], opacity: [0.4, 0] }}
+            viewport={{ once: false, amount: 0 }}
             transition={{ repeat: Infinity, duration: 4.5, delay: 3, ease: "easeOut" }}
             className="absolute rounded-full bg-indigo-300 w-[180px] h-[180px] -ml-[90px] -mt-[90px] blur-[50px] mix-blend-multiply"
           />
@@ -112,7 +116,7 @@ export default function CollaborationSection() {
         <div className="relative w-full max-w-[850px] mb-12 sm:mb-16">
           
           {/* Virtual "Meeting Room" floating tokens (matching image) */}
-          <motion.div animate={{ y: [0, -8, 0] }} transition={{ repeat: Infinity, duration: 4, ease: 'easeInOut' }} className="absolute -left-[12%] top-[15%] hidden lg:flex flex-col items-center gap-1.5 opacity-90">
+          <motion.div whileInView={{ y: [0, -8, 0] }} viewport={{ once: false, amount: 0 }} transition={{ repeat: Infinity, duration: 4, ease: 'easeInOut' }} className="absolute -left-[12%] top-[15%] hidden lg:flex flex-col items-center gap-1.5 opacity-90">
             <span className="text-[12px] text-blue-400 font-medium tracking-wide">●●●</span>
             <span className="text-sm text-white font-semibold drop-shadow-md">Meeting Room</span>
             <div className="flex -space-x-1.5 mt-1">
@@ -122,7 +126,7 @@ export default function CollaborationSection() {
             </div>
           </motion.div>
 
-          <motion.div animate={{ y: [0, 8, 0] }} transition={{ repeat: Infinity, duration: 5, ease: 'easeInOut', delay: 1 }} className="absolute -left-[10%] top-[65%] hidden lg:flex flex-col items-center gap-1.5 opacity-80">
+          <motion.div whileInView={{ y: [0, 8, 0] }} viewport={{ once: false, amount: 0 }} transition={{ repeat: Infinity, duration: 5, ease: 'easeInOut', delay: 1 }} className="absolute -left-[10%] top-[65%] hidden lg:flex flex-col items-center gap-1.5 opacity-80">
             <span className="text-[9px] text-[#777] font-medium tracking-wider uppercase">Starts at 13:00 CET</span>
             <span className="text-base text-[#444] font-semibold drop-shadow-sm">Design Weekly</span>
             <div className="flex -space-x-1.5 mt-1">
@@ -132,7 +136,7 @@ export default function CollaborationSection() {
             </div>
           </motion.div>
 
-          <motion.div animate={{ y: [0, -5, 0] }} transition={{ repeat: Infinity, duration: 4.5, ease: 'easeInOut', delay: 0.5 }} className="absolute -right-[8%] top-[10%] hidden lg:flex flex-col items-center gap-1.5 opacity-80">
+          <motion.div whileInView={{ y: [0, -5, 0] }} viewport={{ once: false, amount: 0 }} transition={{ repeat: Infinity, duration: 4.5, ease: 'easeInOut', delay: 0.5 }} className="absolute -right-[8%] top-[10%] hidden lg:flex flex-col items-center gap-1.5 opacity-80">
             <span className="text-sm text-[#555] font-semibold drop-shadow-sm mb-1">Lounge</span>
             <div className="flex -space-x-1.5">
               {['from-amber-400 to-orange-500', 'from-red-400 to-rose-500'].map((g, i) => (
@@ -141,7 +145,7 @@ export default function CollaborationSection() {
             </div>
           </motion.div>
           
-          <motion.div animate={{ y: [0, 6, 0] }} transition={{ repeat: Infinity, duration: 5.5, ease: 'easeInOut', delay: 1.5 }} className="absolute -right-[10%] top-[70%] hidden lg:flex flex-col items-center gap-1.5 opacity-80">
+          <motion.div whileInView={{ y: [0, 6, 0] }} viewport={{ once: false, amount: 0 }} transition={{ repeat: Infinity, duration: 5.5, ease: 'easeInOut', delay: 1.5 }} className="absolute -right-[10%] top-[70%] hidden lg:flex flex-col items-center gap-1.5 opacity-80">
             <span className="text-sm text-white font-semibold drop-shadow-md mb-1">All hands</span>
             <div className="flex -space-x-1.5">
               {['from-purple-400 to-indigo-500', 'from-cyan-400 to-blue-500'].map((g, i) => (
@@ -150,7 +154,7 @@ export default function CollaborationSection() {
             </div>
           </motion.div>
 
-          <motion.div animate={{ y: [0, 4, 0] }} transition={{ repeat: Infinity, duration: 6, ease: 'easeInOut', delay: 2 }} className="absolute -left-[15%] -bottom-[20%] hidden lg:flex flex-col items-center gap-1.5 opacity-30">
+          <motion.div whileInView={{ y: [0, 4, 0] }} viewport={{ once: false, amount: 0 }} transition={{ repeat: Infinity, duration: 6, ease: 'easeInOut', delay: 2 }} className="absolute -left-[15%] -bottom-[20%] hidden lg:flex flex-col items-center gap-1.5 opacity-30">
             <span className="text-[9px] text-[#999] font-medium tracking-wider uppercase">Starts at 16:00 CET</span>
             <span className="text-base text-[#ccc] font-semibold">Office Hours</span>
             <div className="text-[#ccc] text-lg mt-1">+</div>

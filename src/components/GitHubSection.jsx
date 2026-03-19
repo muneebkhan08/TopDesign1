@@ -103,7 +103,8 @@ export default function GitHubSection() {
 
       {/* High-tech breathing dot grid */}
       <motion.div 
-        animate={{ opacity: [0.5, 0.2, 0.5] }}
+        whileInView={{ opacity: [0.5, 0.2, 0.5] }}
+        viewport={{ once: false, amount: 0 }}
         transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
         className="absolute inset-0 pointer-events-none z-0"
         style={{
@@ -118,13 +119,15 @@ export default function GitHubSection() {
       <div className="absolute inset-0 pointer-events-none z-[1]">
          {/* Orange top-left */}
          <motion.div 
-           animate={{ scale: [1, 1.1, 1], opacity: [0.2, 0.4, 0.2] }}
+           whileInView={{ scale: [1, 1.1, 1], opacity: [0.2, 0.4, 0.2] }}
+           viewport={{ once: false, amount: 0 }}
            transition={{ repeat: Infinity, duration: 8, ease: "easeInOut" }}
            className="absolute top-[-10%] left-[-10%] w-[900px] h-[900px] bg-gradient-to-br from-[#FF4500]/50 to-[#ff8c00]/20 blur-[160px] rounded-full mix-blend-screen" 
          />
          {/* Blue bottom-right */}
          <motion.div 
-           animate={{ scale: [1, 1.15, 1], opacity: [0.2, 0.4, 0.2] }}
+           whileInView={{ scale: [1, 1.15, 1], opacity: [0.2, 0.4, 0.2] }}
+           viewport={{ once: false, amount: 0 }}
            transition={{ repeat: Infinity, duration: 10, ease: "easeInOut", delay: 1 }}
            className="absolute bottom-[-10%] right-[-10%] w-[900px] h-[900px] bg-gradient-to-tl from-[#0070FF]/50 to-[#00ffff]/20 blur-[160px] rounded-full mix-blend-screen" 
          />
